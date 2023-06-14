@@ -1,4 +1,9 @@
 
+
+## Prerequisites
+
+An up to date installation of [Fiji](https://imagej.net/software/fiji/downloads).
+
 ## Setup
 
 * Download this jar file: [n5-ngff-patch-20230614.jar](https://github.com/bogovicj/ome-ngff-java/raw/howto-demo/jars/n5-ngff-patch-20230614.jar)
